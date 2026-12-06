@@ -1,0 +1,50 @@
+# End-to-End Testing Scenarios
+
+Application: Amazon Mobile App
+
+## E2E Scenario 1
+Verify user login with valid credentials.
+
+## E2E Scenario 2
+Verify user login with invalid credentials.
+
+## E2E Scenario 3
+Verify product search using a valid product name.
+
+## E2E Scenario 4
+Verify product search with partial keywords.
+
+## E2E Scenario 5
+Verify product search with unavailable products.
+
+## E2E Scenario 6
+Verify product filters.
+
+## E2E Scenario 7
+Verify product sorting by price.
+
+## E2E Scenario 8
+Verify product details page.
+
+## E2E Scenario 9
+Verify adding a product to Cart.
+
+## E2E Scenario 10
+Verify updating product quantity in Cart.
+
+## E2E Scenario 11
+Verify removing a product from Cart.
+
+## E2E Scenario 12
+Verify adding a product to Wishlist.
+
+## E2E Scenario 13
+Verify applying a valid coupon.
+
+## E2E Scenario 14
+Verify delivery address selection.
+
+## E2E Scenario 15
+Verify order tracking.
+
+Note: These are planned scenarios. Actual execution results must be recorded separately.
