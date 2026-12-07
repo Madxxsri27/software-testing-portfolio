@@ -8,7 +8,7 @@ TC005,Login,Login with invalid email format,Login page open,Enter invalid email 
 TC006,Login,Logout from account,User logged in,Open account and select Sign Out,Test account,User logs out successfully,P0,Smoke,Not tested,Not Executed
 TC007,Login,Check password masking,Login page open,Type password and observe field,Sample password,Password characters are hidden,P1,Security,Not tested,Not Executed
 TC008,Login,Open password recovery,Login page open,Select Forgot Password,Registered email,Recovery process opens,P1,Functional,Not tested,Not Executed
-TC009,Login,Open account page after login,User logged in,Select account section,Valid account,Account page opens,P0,Smoke,Not tested,Not Executed
+TC009,Login,Open account page after login,User logged in,Select account section,Valid account,Account page opens,P0,Smoke,Not tested,Pass
 TC010,Login,Repeated login attempts,Login page open,Enter incorrect password repeatedly,Incorrect password,App handles attempts securely,P1,Security,Not tested,Not Executed
 TC011,Search,Search for valid product,App open,Enter product name and search,Mobile phone,Relevant results displayed,P0,Smoke,Not tested,Not Executed
 TC012,Search,Search for unavailable product,App open,Search unusual product name,XYZ123 product,No results message displayed,P1,Negative,Not tested,Not Executed
