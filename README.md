@@ -1,39 +1,29 @@
-
 # Amazon Shopping App – Manual Testing Portfolio
 
-**Prepared by:** Madhu Shree  
-**Application:** Amazon Shopping App  
-**Device:** OPPO Reno2 F  
-**OS:** Android 11  
-**Testing Type:** Manual Testing
-
 ## Project Overview
-This project demonstrates manual software testing of the Amazon Shopping App. It includes test planning, test scenarios, test cases, test design techniques, execution records and bug reports.
+This project focuses on manual testing of the Amazon Shopping Android application.
 
-## Project Structure
+## Application Details
+- Application: Amazon Shopping App
+- Device: OPPO Reno2 F
+- Operating System: Android 11
+- Testing Type: Manual Testing
 
-| Folder | Description |
-|---|---|
-| test-plan | Application test plan |
-| testing-types | Testing types matrix |
-| e2e-scenarios | 15 end-to-end scenarios |
-| test-cases | Test case documents |
-| bug-reports | Bug reports and improvement observations |
-| notes | Learning notes and testing concepts |
+## Project Contents
+1. Test Plan – Testing objectives, scope, risks and schedule.
+2. Testing Types – 11 testing types with examples.
+3. E2E Scenarios – 15 end-to-end user journeys.
+4. Test Cases – Top 100 test cases.
+5. Bug Reports – Issues requiring verification.
+6. Notes – Testing learning notes.
 
-## Project Deliverables
-- Test Plan
-- Testing Types Matrix
-- 15 E2E Test Scenarios
+## Testing Techniques
 - Equivalence Partitioning
 - Boundary Value Analysis
 - Decision Table Testing
-- Top 100 Test Cases
-- Test Execution Results
-- Bug Reports
 
-## Testing Approach
-Manual testing is performed using sample test data. Real purchases and payments are not performed.
+## Execution Status
+Test execution is in progress. Actual results will be updated after verification.
 
-## Important Note
-This is a learning portfolio. Test results and bugs will be reported only after actual execution and verification.
+## Disclaimer
+Testing is performed for learning purposes. No real purchases or payments are made.
