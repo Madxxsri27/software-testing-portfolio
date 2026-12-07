@@ -1,0 +1,102 @@
+
+ID,Module,Scenario,Precondition,Steps,Test Data,Expected Result,Priority,Type,Actual Result,Status
+TC001,Login,Login with valid credentials,Registered test account,Open app; sign in with valid details,Valid account,User logs in successfully,P0,Smoke,Not tested,Not Executed
+TC002,Login,Login with invalid password,Registered test account,Enter email and incorrect password,Wrong password,Error message displayed,P1,Negative,Not tested,Not Executed
+TC003,Login,Login with empty email,Login page open,Leave email empty and submit,Blank email,Validation displayed,P1,Negative,Not tested,Not Executed
+TC004,Login,Login with empty password,Login page open,Enter email and leave password empty,Blank password,Validation displayed,P1,Negative,Not tested,Not Executed
+TC005,Login,Login with invalid email format,Login page open,Enter invalid email format,abc@,Input rejected or validation displayed,P1,Negative,Not tested,Not Executed
+TC006,Login,Logout from account,User logged in,Open account and select Sign Out,Test account,User logs out successfully,P0,Smoke,Not tested,Not Executed
+TC007,Login,Check password masking,Login page open,Type password and observe field,Sample password,Password characters are hidden,P1,Security,Not tested,Not Executed
+TC008,Login,Open password recovery,Login page open,Select Forgot Password,Registered email,Recovery process opens,P1,Functional,Not tested,Not Executed
+TC009,Login,Open account page after login,User logged in,Select account section,Valid account,Account page opens,P0,Smoke,Not tested,Not Executed
+TC010,Login,Repeated login attempts,Login page open,Enter incorrect password repeatedly,Incorrect password,App handles attempts securely,P1,Security,Not tested,Not Executed
+TC011,Search,Search for valid product,App open,Enter product name and search,Mobile phone,Relevant results displayed,P0,Smoke,Not tested,Not Executed
+TC012,Search,Search for unavailable product,App open,Search unusual product name,XYZ123 product,No results message displayed,P1,Negative,Not tested,Not Executed
+TC013,Search,Search with empty input,App open,Tap search without entering text,Blank input,App handles empty search correctly,P1,Negative,Not tested,Not Executed
+TC014,Search,Search with special characters,App open,Enter special characters and search,@#$%,App handles input safely,P1,Negative,Not tested,Not Executed
+TC015,Search,Search with long text,App open,Enter a very long search phrase,Long text,App remains stable and handles input,P2,Edge,Not tested,Not Executed
+TC016,Search,Search using uppercase letters,App open,Search product in uppercase,MOBILE PHONE,Relevant results displayed,P2,Functional,Not tested,Not Executed
+TC017,Search,Search using lowercase letters,App open,Search product in lowercase,mobile phone,Relevant results displayed,P2,Functional,Not tested,Not Executed
+TC018,Search,Clear search text,Search page open,Enter text and clear it,Mobile phone,Search field becomes empty,P2,Functional,Not tested,Not Executed
+TC019,Search,Check search response time,Internet available,Search a common product,Mobile phone,Results load without unusual delay,P2,Performance,Not tested,Not Executed
+TC020,Search,Search during network interruption,Search page open,Disable internet and search,Mobile phone,Error or retry guidance displayed,P1,Interruption,Not tested,Not Executed
+TC021,Product,Open product details,Search results available,Select a product,Available product,Product details page opens,P0,Smoke,Not tested,Not Executed
+TC022,Product,Check product image,Product page open,Observe product image,Available product,Image displays correctly,P1,Functional,Not tested,Not Executed
+TC023,Product,Check product price,Product page open,Observe displayed price,Available product,Price is visible and consistent,P1,Functional,Not tested,Not Executed
+TC024,Product,Check product description,Product page open,Scroll to description,Available product,Description is displayed,P2,Functional,Not tested,Not Executed
+TC025,Product,Open unavailable product,Search results available,Select unavailable item if shown,Unavailable item,Availability is clearly indicated,P1,Negative,Not tested,Not Executed
+TC026,Product,Change product variation,Product has variations,Select another available option,Size or colour,Selected variation is shown,P1,Functional,Not tested,Not Executed
+TC027,Product,Check product rating,Product page open,View customer rating section,Available product,Rating information appears if available,P2,Functional,Not tested,Not Executed
+TC028,Product,Return from product details,Product page open,Press device Back button,None,Previous page opens,P2,Usability,Not tested,Not Executed
+TC029,Product,Check product loading on slow network,Slow network available,Open a product page,Available product,Loading feedback appears and page recovers,P2,Performance,Not tested,Not Executed
+TC030,Product,Check product page accessibility,Product page open,Use screen reader on page,Screen reader,Important controls have understandable labels,P2,Accessibility,Not tested,Not Executed
+TC031,Cart,Add product to cart,Product available,Select Add to Cart,Available product,Product is added to cart,P0,Smoke,Not tested,Not Executed
+TC032,Cart,Add same product again,Product already in cart,Add same product again,Same product,Cart quantity or entries update correctly,P1,Functional,Not tested,Not Executed
+TC033,Cart,Update quantity to two,Product in cart,Change quantity to 2,Quantity 2,Quantity and total update,P1,Functional,Not tested,Not Executed
+TC034,Cart,Set quantity to zero,Product in cart,Try setting quantity to 0,Quantity 0,Invalid quantity is handled correctly,P1,Negative,Not tested,Not Executed
+TC035,Cart,Enter negative quantity,Product in cart,Try entering negative quantity,Quantity -1,Invalid value is rejected,P1,Negative,Not tested,Not Executed
+TC036,Cart,Remove product,Product in cart,Select Remove,Existing cart item,Product is removed,P0,Functional,Not tested,Not Executed
+TC037,Cart,View empty cart,Cart is empty,Open cart,None,Empty cart message is displayed,P1,Negative,Not tested,Not Executed
+TC038,Cart,Verify cart total,Product in cart,Compare item price and displayed total,One product,Total is calculated correctly,P0,Functional,Not tested,Not Executed
+TC039,Cart,Add multiple products,Two products available,Add both products to cart,Two products,Both products appear in cart,P1,Functional,Not tested,Not Executed
+TC040,Cart,Check cart after app restart,Product in cart,Close and reopen app; view cart,Existing cart item,Cart state is handled correctly,P1,Regression,Not tested,Not Executed
+TC041,Address,Add valid delivery address,User logged in,Open addresses; enter valid details; save,Valid sample address,Address is saved,P0,Functional,Not tested,Not Executed
+TC042,Address,Submit empty address,Address form open,Leave required fields empty and save,Blank fields,Required field validation appears,P1,Negative,Not tested,Not Executed
+TC043,Address,Enter invalid PIN code,Address form open,Enter invalid PIN code,ABC123,Invalid PIN is rejected,P1,Negative,Not tested,Not Executed
+TC044,Address,Enter valid PIN code,Address form open,Enter valid serviceable PIN code,Valid sample PIN,Address serviceability is checked,P1,Functional,Not tested,Not Executed
+TC045,Address,Edit saved address,Address already saved,Edit address and save,Updated sample address,Updated address is saved,P1,Functional,Not tested,Not Executed
+TC046,Address,Delete saved address,Address already saved,Select Delete and confirm,Existing address,Address is removed,P1,Functional,Not tested,Not Executed
+TC047,Address,Enter very long address,Address form open,Enter long address text,Long address,Input is handled without app failure,P2,Edge,Not tested,Not Executed
+TC048,Address,Check address after restart,Address already saved,Restart app and view addresses,Saved address,Address remains available,P2,Regression,Not tested,Not Executed
+TC049,Address,Check PIN code length boundary,Address form open,Enter too few and too many digits,Short and long PIN,Length validation works,P2,Boundary,Not tested,Not Executed
+TC050,Address,Check address field labels,Address form open,Review labels and instructions,None,Labels are clear and understandable,P2,Usability,Not tested,Not Executed
+TC051,Coupon,Apply valid coupon,Eligible product in cart,Enter valid coupon and apply,Valid eligible coupon,Discount is applied,P1,Functional,Not tested,Not Executed
+TC052,Coupon,Apply invalid coupon,Cart available,Enter invalid coupon and apply,INVALID123,Error message displayed,P1,Negative,Not tested,Not Executed
+TC053,Coupon,Apply expired coupon,Cart available,Enter expired coupon and apply,Expired coupon,Expired coupon is rejected,P1,Negative,Not tested,Not Executed
+TC054,Coupon,Apply empty coupon,Cart available,Submit blank coupon field,Blank coupon,Validation is displayed,P2,Negative,Not tested,Not Executed
+TC055,Coupon,Apply coupon to ineligible item,Ineligible product in cart,Enter coupon and apply,Ineligible coupon,Eligibility message displayed,P1,Negative,Not tested,Not Executed
+TC056,Coupon,Apply same coupon twice,Coupon already applied,Try applying same coupon again,Same coupon,Duplicate discount is prevented,P1,Negative,Not tested,Not Executed
+TC057,Coupon,Remove applied coupon,Coupon applied,Select remove coupon,None,Discount is removed,P2,Functional,Not tested,Not Executed
+TC058,Coupon,Verify discount calculation,Eligible coupon available,Apply coupon and compare summary,Sample coupon,Discount amount is correct,P1,Functional,Not tested,Not Executed
+TC059,Coupon,Enter coupon with spaces,Cart available,Enter coupon with leading or trailing spaces, CODE123 ,Input is handled correctly,P2,Edge,Not tested,Not Executed
+TC060,Coupon,Enter very long coupon text,Cart available,Enter long coupon value,Long text,Input is handled safely,P2,Boundary,Not tested,Not Executed
+TC061,Checkout,Open checkout,Product in cart,Select Proceed to Buy,Cart item,Checkout page opens,P0,Smoke,Not tested,Not Executed
+TC062,Checkout,Select delivery address,Checkout open,Select saved address,Saved address,Selected address is displayed,P0,Functional,Not tested,Not Executed
+TC063,Checkout,Verify order summary,Checkout open,Review items and total,Cart item,Order summary is correct,P0,Functional,Not tested,Not Executed
+TC064,Checkout,Check delivery charges,Checkout open,Review delivery charges,Cart item,Charges are displayed correctly,P1,Functional,Not tested,Not Executed
+TC065,Checkout,Change payment method,Checkout open,Select another available payment method,Available method,Selected method is displayed,P1,Functional,Not tested,Not Executed
+TC066,Checkout,Continue without address,Checkout open,Try proceeding without selecting address,No address,Validation message appears,P1,Negative,Not tested,Not Executed
+TC067,Checkout,Use back navigation,Checkout open,Press Back and return,None,Previous screen opens correctly,P2,Usability,Not tested,Not Executed
+TC068,Checkout,Disable internet during checkout,Checkout open,Disable internet and observe,No network,App displays suitable error or retry,P1,Interruption,Not tested,Not Executed
+TC069,Checkout,Check checkout loading time,Internet available,Open checkout and observe loading,Cart item,Checkout loads without unusual delay,P2,Performance,Not tested,Not Executed
+TC070,Checkout,Stop before placing order,Checkout open,Review details and exit before final order action,None,No order is placed,P0,Smoke,Not tested,Not Executed
+TC071,Orders,Open order history,User logged in with order history,Open Your Orders,Existing account,Order list is displayed,P1,Functional,Not tested,Not Executed
+TC072,Orders,View existing order details,Existing order available,Select an order,Existing order,Order details are displayed,P1,Functional,Not tested,Not Executed
+TC073,Orders,Track an existing order,Trackable order available,Select Track Package,Existing order,Available tracking details appear,P1,Functional,Not tested,Not Executed
+TC074,Orders,View order history with no orders,Account has no orders,Open Your Orders,Empty order history,Empty state is displayed,P2,Negative,Not tested,Not Executed
+TC075,Orders,Refresh order list,Order history available,Refresh or reopen order list,Existing account,Latest available information appears,P2,Regression,Not tested,Not Executed
+TC076,Orders,Check order status labels,Order details available,Review order status,None,Status is understandable,P2,Usability,Not tested,Not Executed
+TC077,Orders,Load order details on slow network,Existing order available,Open order details on slow network,Existing order,Loading feedback and recovery work,P2,Performance,Not tested,Not Executed
+TC078,Orders,Check order accessibility,Order details open,Use screen reader on order details,Screen reader,Important information is accessible,P2,Accessibility,Not tested,Not Executed
+TC079,Orders,Return from order details,Order details open,Press Back,None,Order list opens,P2,Functional,Not tested,Not Executed
+TC080,Orders,Check order privacy,User logged in,Open own order details,Own account,Private order details require account access,P1,Security,Not tested,Not Executed
+TC081,Compatibility,Run app on Android 11,OPPO Reno2 F available,Open and navigate app,Android 11,App works on test device,P1,Compatibility,Not tested,Not Executed
+TC082,Compatibility,Run on another Android version,Second Android device available,Open app and test main screens,Other Android version,Main screens remain usable,P2,Compatibility,Not tested,Not Executed
+TC083,Compatibility,Check smaller screen layout,Smaller screen device available,Open home and product pages,Small screen,Content fits screen correctly,P2,Compatibility,Not tested,Not Executed
+TC084,Compatibility,Check larger screen layout,Larger screen device available,Open home and product pages,Large screen,Content uses screen space correctly,P2,Compatibility,Not tested,Not Executed
+TC085,Compatibility,Check portrait orientation,Device supports orientation change,Use app in portrait mode,Portrait,Layout displays correctly,P2,Compatibility,Not tested,Not Executed
+TC086,Compatibility,Check landscape orientation,Device supports orientation change,Rotate device if app supports it,Landscape,Layout remains usable,P2,Compatibility,Not tested,Not Executed
+TC087,Compatibility,Check Wi-Fi network,Wi-Fi available,Open app and search,Wi-Fi,App works using Wi-Fi,P2,Compatibility,Not tested,Not Executed
+TC088,Compatibility,Check mobile data network,Mobile data available,Open app and search,Mobile data,App works using mobile data,P2,Compatibility,Not tested,Not Executed
+TC089,Compatibility,Check app after OS update,Updated compatible device available,Open app and test login and search,Updated OS,Core features remain usable,P2,Compatibility,Not tested,Not Executed
+TC090,Compatibility,Check display scaling,Device display settings available,Change display size and open app,Changed display scaling,Text and controls remain usable,P2,Compatibility,Not tested,Not Executed
+TC091,Performance,Check app launch time,App installed,Launch app and observe startup,Normal network,App launches without unusual delay,P2,Performance,Not tested,Not Executed
+TC092,Performance,Check scrolling smoothness,Search results available,Scroll through product results,Product list,Scrolling remains responsive,P2,Performance,Not tested,Not Executed
+TC093,Performance,Check image loading,Product page open,Observe image loading,Product image,Images load without unusual delay,P2,Performance,Not tested,Not Executed
+TC094,Accessibility,Check screen reader labels,Screen reader enabled,Navigate buttons and fields,Screen reader,Controls have meaningful labels,P2,Accessibility,Not tested,Not Executed
+TC095,Accessibility,Check text readability,App open,Review text size and contrast,Default display,Text is readable,P2,Accessibility,Not tested,Not Executed
+TC096,Localization,Check currency display,App region settings available,View product price,Selected region,Price uses expected currency,P2,Localization,Not tested,Not Executed
+TC097,Localization,Check language setting,Language options available,Change language if supported,Selected language,App text follows selected language,P2,Localization,Not tested,Not Executed
+TC098,Interruption,Receive phone call while browsing,App open,Receive or simulate incoming call and return,Incoming call,App resumes without unexpected data loss,P2,Interruption,Not tested,Not Executed
+TC099,Interruption,Switch apps and return,App open,Switch to another app and return,Background app switch,App state is handled correctly,P2,Interruption,Not tested,Not Executed
+TC100,Interruption,Restore network after disconnection,App open with internet,Disable then restore internet,Network off and on,App recovers and allows retry,P1,Interruption,Not tested,Not Executed
