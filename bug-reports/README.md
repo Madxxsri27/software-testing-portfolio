@@ -1,56 +1,54 @@
-# Amazon Mobile App – Bug Reports
-
-Prepared by: Madhu Shree
-Device: OPPO Reno2 F
-OS: Android 11
+# Amazon App – Bug Reports
 
 ## Bug Report 1
-
-**Bug ID:** BUG001  
-**Module:** Search  
-**Issue:** Search results may load slowly on a poor internet connection.  
-**Expected Result:** Results should load or show a clear loading message.  
-**Priority:** Medium  
-**Status:** Needs Verification
+- Bug ID: BUG001
+- Title: Search results not displayed for valid search
+- Module: Search
+- Severity: High
+- Priority: P1
+- Status: Needs Verification
+- Expected Result: Relevant products should appear.
+- Actual Result: Not yet verified.
+- Test Data: Mobile phone
 
 ## Bug Report 2
-
-**Bug ID:** BUG002  
-**Module:** Cart  
-**Issue:** Invalid quantity should not be accepted.  
-**Expected Result:** App should display a validation message.  
-**Priority:** High  
-**Status:** Needs Verification
+- Bug ID: BUG002
+- Title: Product image not loading
+- Module: Product Details
+- Severity: Medium
+- Priority: P2
+- Status: Needs Verification
+- Expected Result: Product image should load clearly.
+- Actual Result: Not yet verified.
 
 ## Bug Report 3
-
-**Bug ID:** BUG003  
-**Module:** Login  
-**Issue:** Password should not be visible by default.  
-**Expected Result:** Password characters should be masked.  
-**Priority:** High  
-**Status:** Needs Verification
+- Bug ID: BUG003
+- Title: Cart quantity not updating
+- Module: Cart
+- Severity: Medium
+- Priority: P2
+- Status: Needs Verification
+- Expected Result: Cart quantity should update correctly.
+- Actual Result: Not yet verified.
 
 ## Bug Report 4
-
-**Bug ID:** BUG004  
-**Module:** Product  
-**Issue:** Product images may take time to load.  
-**Expected Result:** Images should load properly with a loading indicator.  
-**Priority:** Medium  
-**Status:** Needs Verification
+- Bug ID: BUG004
+- Title: Wishlist item not removed
+- Module: Wishlist
+- Severity: Medium
+- Priority: P2
+- Status: Needs Verification
+- Expected Result: Removed product should disappear from wishlist.
+- Actual Result: Not yet verified.
 
 ## Bug Report 5
+- Bug ID: BUG005
+- Title: Delivery PIN code not updating
+- Module: Delivery
+- Severity: High
+- Priority: P1
+- Status: Needs Verification
+- Expected Result: Valid PIN code should update successfully.
+- Actual Result: Not yet verified.
 
-**Bug ID:** BUG005  
-**Module:** Accessibility  
-**Issue:** Some buttons may not have clear screen-reader labels.  
-**Expected Result:** Important buttons should have understandable labels.  
-**Priority:** Medium  
-**Status:** Needs Verification
-
-## Note
-
-These are potential issues and improvement points.
-They are not confirmed bugs.
-Actual bugs must be reported only after testing and observing the issue.
+**Note:** These are test ideas, not confirmed bugs. Report a bug only after reproducing an actual failure.
