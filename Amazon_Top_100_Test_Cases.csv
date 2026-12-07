@@ -10,21 +10,21 @@ TC007,Login,Check password masking,Login page open,Type password and observe fie
 TC008,Login,Open password recovery,Login page open,Select Forgot Password,Registered email,Recovery process opens,P1,Functional,Not tested,Not Executed
 TC009,Login,Open account page after login,User logged in,Select account section,Valid account,Account page opens,P0,Smoke,Not tested,Pass
 TC010,Login,Repeated login attempts,Login page open,Enter incorrect password repeatedly,Incorrect password,App handles attempts securely,P1,Security,Not tested,Not Executed
-TC011,Search,Search for valid product,App open,Enter product name and search,Mobile phone,Relevant results displayed,P0,Smoke,Not tested,Not Executed
+TC011,Search,Search for valid product,App open,Enter product name and search,Mobile phone,Relevant results displayed,P0,Smoke,Not tested,Pass
 TC012,Search,Search for unavailable product,App open,Search unusual product name,XYZ123 product,No results message displayed,P1,Negative,Not tested,Not Executed
-TC013,Search,Search with empty input,App open,Tap search without entering text,Blank input,App handles empty search correctly,P1,Negative,Not tested,Not Executed
-TC014,Search,Search with special characters,App open,Enter special characters and search,@#$%,App handles input safely,P1,Negative,Not tested,Not Executed
-TC015,Search,Search with long text,App open,Enter a very long search phrase,Long text,App remains stable and handles input,P2,Edge,Not tested,Not Executed
-TC016,Search,Search using uppercase letters,App open,Search product in uppercase,MOBILE PHONE,Relevant results displayed,P2,Functional,Not tested,Not Executed
-TC017,Search,Search using lowercase letters,App open,Search product in lowercase,mobile phone,Relevant results displayed,P2,Functional,Not tested,Not Executed
-TC018,Search,Clear search text,Search page open,Enter text and clear it,Mobile phone,Search field becomes empty,P2,Functional,Not tested,Not Executed
-TC019,Search,Check search response time,Internet available,Search a common product,Mobile phone,Results load without unusual delay,P2,Performance,Not tested,Not Executed
-TC020,Search,Search during network interruption,Search page open,Disable internet and search,Mobile phone,Error or retry guidance displayed,P1,Interruption,Not tested,Not Executed
-TC021,Product,Open product details,Search results available,Select a product,Available product,Product details page opens,P0,Smoke,Not tested,Not Executed
-TC022,Product,Check product image,Product page open,Observe product image,Available product,Image displays correctly,P1,Functional,Not tested,Not Executed
-TC023,Product,Check product price,Product page open,Observe displayed price,Available product,Price is visible and consistent,P1,Functional,Not tested,Not Executed
-TC024,Product,Check product description,Product page open,Scroll to description,Available product,Description is displayed,P2,Functional,Not tested,Not Executed
-TC025,Product,Open unavailable product,Search results available,Select unavailable item if shown,Unavailable item,Availability is clearly indicated,P1,Negative,Not tested,Not Executed
+TC013,Search,Search with empty input,App open,Tap search without entering text,Blank input,App handles empty search correctly,P1,Negative,Not tested,Pass
+TC014,Search,Search with special characters,App open,Enter special characters and search,@#$%,App handles input safely,P1,Negative,Not tested,Pass
+TC015,Search,Search with long text,App open,Enter a very long search phrase,Long text,App remains stable and handles input,P2,Edge,Not tested,Pass
+TC016,Search,Search using uppercase letters,App open,Search product in uppercase,MOBILE PHONE,Relevant results displayed,P2,Functional,Not tested,Pass
+TC017,Search,Search using lowercase letters,App open,Search product in lowercase,mobile phone,Relevant results displayed,P2,Functional,Not tested,Pass
+TC018,Search,Clear search text,Search page open,Enter text and clear it,Mobile phone,Search field becomes empty,P2,Functional,Not tested,Pass
+TC019,Search,Check search response time,Internet available,Search a common product,Mobile phone,Results load without unusual delay,P2,Performance,Not tested,Pass
+TC020,Search,Search during network interruption,Search page open,Disable internet and search,Mobile phone,Error or retry guidance displayed,P1,Interruption,Not tested,Pass
+TC021,Product,Open product details,Search results available,Select a product,Available product,Product details page opens,P0,Smoke,Not tested,Pass
+TC022,Product,Check product image,Product page open,Observe product image,Available product,Image displays correctly,P1,Functional,Not tested,Pass
+TC023,Product,Check product price,Product page open,Observe displayed price,Available product,Price is visible and consistent,P1,Functional,Not tested,Pass
+TC024,Product,Check product description,Product page open,Scroll to description,Available product,Description is displayed,P2,Functional,Not tested,Pass
+TC025,Product,Open unavailable product,Search results available,Select unavailable item if shown,Unavailable item,Availability is clearly indicated,P1,Negative,Not tested,Pass
 TC026,Product,Change product variation,Product has variations,Select another available option,Size or colour,Selected variation is shown,P1,Functional,Not tested,Not Executed
 TC027,Product,Check product rating,Product page open,View customer rating section,Available product,Rating information appears if available,P2,Functional,Not tested,Not Executed
 TC028,Product,Return from product details,Product page open,Press device Back button,None,Previous page opens,P2,Usability,Not tested,Not Executed
