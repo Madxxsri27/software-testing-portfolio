@@ -1,4 +1,3 @@
-
 ID,Module,Scenario,Precondition,Steps,Test Data,Expected Result,Priority,Type,Actual Result,Status
 TC001,Login,Login with valid credentials,Registered test account,Open app; sign in with valid details,Valid account,User logs in successfully,P0,Smoke,Not tested,Not Executed
 TC002,Login,Login with invalid password,Registered test account,Enter email and incorrect password,Wrong password,Error message displayed,P1,Negative,Not tested,Not Executed
