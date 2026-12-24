@@ -1,0 +1,2 @@
+# Companies already contacted - one per line
+# Format: CompanyName | Date
